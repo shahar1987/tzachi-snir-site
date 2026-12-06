@@ -1,7 +1,7 @@
 /* Apple-style system: grouped background, inset grouped lists, translucent chrome, springs in app.js. */
 :root {
   --bg: #f2f2f7; --bg-2: #ffffff; --fill: rgba(120, 120, 128, .12); --fill-2: rgba(120, 120, 128, .2);
-  --label: #000; --label-2: rgba(60, 60, 67, .6); --label-3: rgba(60, 60, 67, .3); --sep: rgba(60, 60, 67, .18);
+  --label: #000; --label-2: rgba(60, 60, 67, .75); --label-3: rgba(60, 60, 67, .3); --sep: rgba(60, 60, 67, .18);
   --tint: #007aff; --tint-fill: #0062cc; --go: #1e7f3a; --red: #ff3b30; --orange: #ff9500; --green: #34c759; --indigo: #5856d6; --gray: #8e8e93; --teal: #30b0c7;
   --chrome: rgba(249, 249, 249, .78); --scrim: rgba(0, 0, 0, .32);
   --r-l: 22px; --r-m: 14px; --r-s: 10px;
